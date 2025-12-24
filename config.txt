@@ -1,0 +1,2 @@
+composer require phpoffice/phpword
+jangan lupa di download
